@@ -53,6 +53,40 @@
       "year": "2026"
     },
     {
+      "id": "Tallyporter",
+      "name": "TallyPorter",
+      "description": "TallyPorter is a smart accounting and financial management solution designed to simplify bookkeeping, billing, and business financial operations.",
+      "longDescription": "TallyPorter is an innovative financial management solution designed to simplify accounting and streamline everyday business operations. It aims to help businesses manage financial records, monitor transactions, organize expenses, and maintain accurate accounting information through a user-friendly platform. By reducing manual work and improving financial organization, TallyPorter helps businesses save time, increase productivity, and make informed financial decisions. Its primary objective is to make accounting more accessible, efficient, and reliable for individuals, entrepreneurs, and businesses.",
+      "image": "assets/tallyporter.png",
+      "icon": "assets/tallyporter.png",
+      "category": "Financial & Account",
+      "type": "Financial",
+      "status": "Live",
+      "featured": true,
+      "technologies": ["React","TypeScript","MongoDB","Chart.js","Neon"],
+      "links": {
+        "demo": "https://tallyporter.vercel.app/"
+      },
+      "year": "2026"
+    },
+    {
+      "id": "GREEN TRACK",
+      "name": "Green Track",
+      "description": "Green Track is a smart environmental sustainability solution designed to monitor environmental impact, promote responsible waste management, and encourage eco-friendly practices.",
+      "longDescription":"Green Track is an innovative sustainability-focused solution designed to promote environmental awareness and responsible resource management. It aims to help individuals, communities, and organizations monitor their environmental impact, track carbon footprints, manage waste, and adopt sustainable practices. By combining technology with environmental responsibility, Green Track encourages users to make informed decisions, reduce pollution, conserve natural resources, and contribute to a cleaner and greener planet. Its mission is to make sustainability more accessible, measurable, and achievable while supporting a healthier environment for future generations.",
+      "image": "assets/greentrack.png",
+      "icon": "assets/greentrack.png",
+      "category": "Social",
+      "type": "Enviroment",
+      "status": "Live",
+      "featured": true,
+      "technologies": ["React", "Socket.io","TypeScript","Neon","MongoDB"],
+      "links": {
+        "demo": "https://greentrack-nine.vercel.app/"
+      },
+      "year": "2026"
+    },
+    {
       "id": "AI Signbridge",
       "name": "AI Signbridge",
       "description": "An Project for Blind people for there daily help ",
